@@ -23,6 +23,9 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   useEffect(() => {
     loadKbs();
+  }, [selectedKb?.id]);
+
+  useEffect(() => {
     checkHealth();
     const interval = setInterval(checkHealth, 20000);
     return () => clearInterval(interval);
