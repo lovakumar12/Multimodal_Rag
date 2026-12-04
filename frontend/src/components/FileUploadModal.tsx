@@ -157,6 +157,7 @@ export const FileUploadModal: React.FC<FileUploadModalProps> = ({
               multiple
               accept=".pdf,.pptx,.docx,.png,.jpg,.jpeg,.webp"
               className="hidden"
+              onClick={(e) => e.stopPropagation()}
               onChange={(e) => handleFiles(e.target.files)}
             />
           </div>
